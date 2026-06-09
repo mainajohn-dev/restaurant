@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aura</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <!-- Header with restaurant name on left, navigation on right -->
+    <header style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 2rem; background-color: #212529; color: white; border-bottom: 1px solid #495057;">
+      <div>
+        <h1 style="margin: 0; font-size: 1.8rem;">Aura</h1>
+      </div>
+      <nav style="display: flex; gap: 2rem;">
+        <a href="#home" style="color: #be7272; text-decoration: none; font-size: 1rem;">Home</a>
+        <a href="#menu" style="color: #be7272; text-decoration: none; font-size: 1rem;">Menu</a>
+        <a href="#about" style="color: #be7272; text-decoration: none; font-size: 1rem;">About us</a>
+        <a href="#contact" style="color: #be7272  ; text-decoration: none; font-size: 1rem;">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main style="padding: 2rem;">
+      <h2>Welcome to Aura Restaurant</h2>
+      <p>Experience fine dining at its best.</p>
+    </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    /* Additional styles for the navbar */
+    .navbar {
+      background: rgba(26, 20, 16, 0.97);
+      padding: 1rem 0;
+      border-bottom: 1px solid rgba(212, 168, 83, 0.2);
+    }
+    /* background image for main content */
+    main {
+      background-image: url('background.jpg');
+      background-size: cover;
+      min-height: calc(100vh - 84px);
+      padding: 4rem 2rem;
+      background-position: center;
+      color: rgb(26, 3, 3);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background-color: #1a1a1a;
+      color: #ffffffe0; ;
+    }
+    .navbar.scrolled {
+      background: rgba(26, 20, 16, 0.97);
+      padding: 0.8rem 0;
+      border-bottom: 1px solid rgba(212, 168, 83, 0.2);
+    }
+    .menu-card {
+      background: rgba(255,255,255,0.02);
+      border-radius: 0.75rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .menu-img-wrap {
+      width: 100%;
+      height: 230px;
+      overflow: hidden;
+    }
+    .menu-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .menu-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .navbar-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+    }
+    .navbar-brand span { color: var(--ember); }
+    .nav-link {
+      color: var(--cream) !important;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.4rem 1rem !important;
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 1rem; right: 1rem;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.3s;
+    }
+    .nav-link:hover::after { transform: scaleX(1); }
+    .nav-link:hover { color: var(--gold) !important; }
+    .navbar-toggler { border-color: var(--gold); }
+    .navbar-toggler-icon { filter: invert(1); }
+    /* ── HERO ── */
+    .hero {
+      background-image: url('hero.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: rgb(19, 1, 1);
+      text-align: center;
+    }
+  </style>
+  <!--menu section-->
+  <section id="menu" style="padding: 2rem;">
+    <h2 style="align-items: center;">Our Menu</h2>
+    <p>Discover our exquisite dishes crafted with the finest ingredients.</p>
+  </section>
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Crafted with fire</p>
+      <h2 class="section-title">Signature Dishes</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="menu-card h-100">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Wagyu Ribeye">
+          </div>
+          <div class="menu-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5>Wagyu Ribeye</h5>
+              <span class="badge-tag">Signature</span>
+            </div>
+            <p>28-day dry-aged, kissed by charcoal flame, served with truffle jus and smoked bone marrow butter.</p>
+            <span class="menu-price">Ksh 5,800</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card h-100">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Saffron Lobster">
+          </div>
+          <div class="menu-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5>Saffron Lobster</h5>
+              <span class="badge-tag">Seasonal</span>
+            </div>
+            <p>Whole grilled lobster in a saffron-white wine reduction with charred fennel and citrus oil.</p>
+            <span class="menu-price">Ksh 6,400</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card h-100">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=600&q=80" alt="Wild Mushroom Risotto">
+          </div>
+          <div class="menu-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5>Wild Mushroom Risotto</h5>
+              <span class="badge-tag">Vegetarian</span>
+            </div>
+            <p>Carnaroli rice, porcini & chanterelle, aged Parmigiano Reggiano, finished with black truffle shavings.</p>
+            <span class="menu-price">Ksh 2,900</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card h-100">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Ember Duck Confit">
+          </div>
+          <div class="menu-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5>Ember Duck Confit</h5>
+              <span class="badge-tag">Chef's Pick</span>
+            </div>
+            <p>Slow-rendered duck leg, crisp skin, stone-fruit compote, roasted celeriac, and aged balsamic.</p>
+            <span class="menu-price">Ksh 3,600</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card h-100">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Charred Cauliflower">
+          </div>
+          <div class="menu-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5>Charred Cauliflower</h5>
+              <span class="badge-tag">Vegan</span>
+            </div>
+            <p>Whole roasted head, romesco sauce, toasted almonds, capers, and preserved lemon gremolata.</p>
+            <span class="menu-price">Ksh 2,200</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="menu-card h-100">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80" alt="Dark Chocolate Soufflé">
+          </div>
+          <div class="menu-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5>Dark Chocolate Soufflé</h5>
+              <span class="badge-tag">Dessert</span>
+            </div>
+            <p>Valrhona 72%, airy and molten-centred, paired with salted caramel ice cream and praline dust.</p>
+            <span class="menu-price">Ksh 1,400</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+ <!-- About section -->
+    <section id="about" style="padding: 3rem 2rem; background: #f8f9fa; color: #212529;">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <h2>About Aura</h2>
+            <p style="max-width: 36rem;">Aura is a modern dining destination where elegant flavor, seasonal ingredients, and warm hospitality come together. Our culinary team crafts each dish with precision and creativity to give you a memorable dining experience.</p>
+            <p style="max-width: 36rem;">From carefully sourced produce to handcrafted desserts, every detail is designed to delight your senses and celebrate the art of great food.</p>
+          </div>
+          <div class="col-lg-6">
+            <div style="border-radius: 1rem; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80" alt="About Aura" style="width: 100%; display: block;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Reserve your table</p>
+      <h2 class="section-title">Get in Touch</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="contact-inner">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Your name" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="you@example.com" />
+            </div>
+            <div class="col-12">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="5" placeholder="Reservation request, dietary needs, special occasions…"></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button class="btn btn-submit">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-4 mb-3 mb-md-0">
+        <div class="footer-brand">Ember & Salt</div>
+        <p class="mt-1">The Courtyard, Karen, Nairobi</p>
+      </div>
+      <div class="col-md-4 text-center mb-3 mb-md-0">
+        <p>&copy; 2025 Ember & Salt. All rights reserved.</p>
+      </div>
+      <div class="col-md-4 text-md-end social-icons">
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+  </body>
+</html>
